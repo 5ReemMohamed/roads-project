@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <!-- Basic Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>بصمة الطرق للاسفلت والمقاولات | رصف الطرق وأعمال البنية التحتية في السعودية</title>
+
+    <meta name="description"
+        content="شركة بصمة الطرق للاسفلت والمقاولات متخصصة في رصف الطرق، أعمال الأسفلت، صيانة الطرق، تنفيذ المواقف، والبنية التحتية في المملكة العربية السعودية بأعلى جودة وأحدث المعدات.">
+
+    <meta name="keywords"
+        content="رصف الطرق, أسفلت, مقاولات, صيانة طرق, تنفيذ مواقف, بنية تحتية, شركة طرق السعودية, Asphalt Saudi Arabia, road construction, road paving">
+
+    <meta name="author" content="بصمة الطرق للاسفلت والمقاولات">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="language" content="Arabic">
+
+    <meta name="theme-color" content="#ff6a00">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://your-domain.com">
+
+    <!-- Open Graph (Facebook / WhatsApp) -->
+    <meta property="og:title" content="بصمة الطرق للاسفلت والمقاولات">
+    <meta property="og:description"
+        content="متخصصون في رصف الطرق وأعمال الأسفلت والبنية التحتية في السعودية بأعلى جودة.">
+    <meta property="og:image" content="https://your-domain.com/images/og-image.jpg">
+    <meta property="og:url" content="https://your-domain.com">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="بصمة الطرق للاسفلت والمقاولات">
+    <meta name="twitter:description" content="رصف طرق - أسفلت - بنية تحتية في السعودية">
+    <meta name="twitter:image" content="https://your-domain.com/images/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div id="loadingScreen" class="loading-screen">
+
+        <div class="loading-blobs">
+            <div class="blob blob-primary"></div>
+            <div class="blob blob-secondary"></div>
+        </div>
+
+        <div class="loading-content">
+
+            <div class="loading-logo">
+                <img src="images/logo.png" width="100" height="100" />
+            </div>
+
+            <div class="loading-text">
+                <h4>بصمة الطرق</h4>
+                <p>للاسفلت والمقاولات</p>
+            </div>
+            <div class="progress-bar">
+                <div id="progressBar" class="progress-fill"></div>
+            </div>
+
+            <div id="progressText" class="progress-text">0%</div>
+
+        </div>
+
+    </div>
+
+    <header id="header" class="fixed-top transition-header">
+        <div class="container">
+            <div class="header-wrapper d-flex align-items-center justify-content-between">
+                <div class="logo-wrapper d-flex align-items-center gap-1" onclick="scrollToTop()">
+
+                    <img src="images/logo.png" alt="بصمة الطرق" width="84" height="84">
+
+                    <div class="d-flex flex-column">
+                        <span class="fw-bold text-white fs-6">
+                            بصمة الطرق
+                        </span>
+
+                        <span class="text-orange small">
+                            للاسفلت والمقاولات
+                        </span>
+                    </div>
+                </div>
+                <nav class="desktop-nav d-none d-lg-flex align-items-center gap-5">
+                    <button onclick="scrollToSection('#hero')" class="nav-btn">
+                        الرئيسية
+                    </button>
+
+                    <button onclick="scrollToSection('#about')" class="nav-btn">
+                        من نحن
+                    </button>
+
+                    <button onclick="scrollToSection('#services')" class="nav-btn">
+                        خدماتنا
+                    </button>
+
+                    <button onclick="scrollToSection('#why-us')" class="nav-btn">
+                        لماذا نحن
+                    </button>
+
+                    <button onclick="scrollToSection('#contact')" class="nav-btn">
+                        تواصل معنا
+                    </button>
+
+                </nav>
+
+                <div class="d-flex align-items-center gap-3">
+
+                    <button onclick="scrollToSection('#contact')"
+                        class="cta-btn d-none d-sm-flex align-items-center gap-2 gradient-orange">
+
+                        <i class="bi bi-telephone-fill"></i>
+
+                        <span> اطلب عرض سعر</span>
+                    </button>
+                    <button id="menuBtn" class="menu-btn d-lg-none">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+
+    <div id="mobileMenu" class="mobile-menu">
+
+        <div class="mobile-menu-content">
+
+            <button onclick="scrollToSection('#hero')" class="mobile-link">
+                الرئيسية
+            </button>
+
+            <button onclick="scrollToSection('#about')" class="mobile-link">
+                من نحن
+            </button>
+
+            <button onclick="scrollToSection('#services')" class="mobile-link">
+                خدماتنا
+            </button>
+
+            <button onclick="scrollToSection('#why-us')" class="mobile-link">
+                لماذا نحن
+            </button>
+
+            <button onclick="scrollToSection('#contact')" class="mobile-link">
+                تواصل معنا
+            </button>
+
+            <button onclick="scrollToSection('#contact')" class="mobile-cta d-sm-none gradient-orange glow-orange">
+
+                <i class="bi bi-telephone-fill"></i>
+
+                <span> اطلب عرض سعر</span>
+
+            </button>
+
+        </div>
+    </div>
+
+
+    <section id="hero" class="hero-section position-relative overflow-hidden min-vh-100 d-flex align-items-center">
+
+        <div id="parallaxBg" class="position-absolute top-0 start-0 w-100 h-100 hero-parallax scale-110">
+
+            <img src="images/img-5.jpg" class="w-100 h-100 object-fit-cover" alt="road" />
+            <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+            <div class="position-absolute bottom-0 start-0 w-100 h-25 bg-gradient-to-top"></div>
+        </div>
+        <div class="container position-relative z-2">
+
+            <div class="content" data-aos="fade-up">
+                <div
+                    class="d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill border border-primary mb-4 animate-fade-up">
+                    <span class="orange-dot"></span>
+                    <span class="text-uppercase small fw-bold text-orange">
+                        شركة رائدة في البنية التحتية
+                    </span>
+                </div>
+                <h1 class="display-3 fw-black text-white mb-3 animate-fade-up fw-bolder h-100">
+                    نبني الطرق
+                    <span class="d-block text-gradient-orange">بجودة تدوم</span>
+                </h1>
+
+                <p class="text-white fs-5 mb-4 animate-fade-up py-3">
+                    بصمة الطرق للاسفلت والمقاولات — تنفيذ مشاريع الطرق والبنية التحتية بأعلى جودة.
+                </p>
+
+                <div class="d-flex flex-column flex-sm-row gap-3 animate-fade-up">
+
+                    <button onclick="scrollToContact()"
+                        class="btn gradient-orange text-white px-4 py-3 rounded-pill fw-bold glow-orange">
+                        <i class="bi bi-file-text mx-2"></i>
+                        <span> اطلب عرض سعر</span>
+                    </button>
+
+                    <button onclick="scrollToContact()" class="btn btn-outline-light px-4 py-3 rounded-pill fw-bold">
+                        <i class="bi bi-telephone mx-2"></i>
+                        <span>
+                            تواصل معنا
+                        </span>
+                    </button>
+
+                </div>
+                <div class="d-flex flex-wrap gap-2 mt-5 animate-fade-up my-5">
+                    <div class="text-white stat">
+                        <div class="fw-bold text-orange fs-4">+15</div>
+                        <div class="small text-white">سنة خبرة</div>
+                    </div>
+                    <div class="text-white stat">
+                        <div class="fw-bold text-orange fs-4">+500</div>
+                        <div class="small text-white">مشروع منجز</div>
+                    </div>
+                    <div class="text-white stat">
+                        <div class="fw-bold text-orange fs-4">+200</div>
+                        <div class="small text-white">عميل راضٍ</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-5">
+                <button onclick="scrollToAbout()" class="hero-scroll-btn">
+
+                    <div class="scroll-text">اكتشف المزيد</div>
+
+                    <div class="scroll-mouse">
+                        <div class="scroll-dot"></div>
+                    </div>
+
+                </button>
+            </div>
+        </div>
+
+    </section>
+    <section id="about" class="about-section  position-relative overflow-hidden">
+
+        <div class="about-blob"></div>
+
+        <div class="container">
+            <div class="d-flex align-items-center gap-3 mb-4 " data-aos="fade-up">
+                <span class="section-line"></span>
+                <span class="text-orange fw-bold text-uppercase">من نحن</span>
+            </div>
+
+            <div class="row align-items-center g-4" data-aos="fade-up">
+                <div class="col-lg-6">
+
+                    <h2 class="fw-black display-6  fw-bolder mb-4">
+                        رواد البنية التحتية
+                        <span class="d-block text-gradient-orange">
+                            منذ أكثر من 15 عاماً
+                        </span>
+                    </h2>
+
+                    <p class="text-white my-3 ">
+                        شركة بصمة الطرق للاسفلت والمقاولات هي شركة رائدة متخصصة في تنفيذ مشاريع الطرق والبنية التحتية.
+                    </p>
+
+                    <p class="text-white ">
+                        نعمل بأحدث التقنيات والمعدات لضمان أعلى جودة ومعايير السلامة.
+                    </p>
+                    <div class="row gx-4 gy-2  mt-3">
+
+                        <div class="col-12 col-sm-6">
+                            <div class="highlight-card ">
+                                <i class="bi bi-patch-check text-orange"></i>
+                                <span>شهادات جودة معتمدة دولياً</span>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6">
+                            <div class="highlight-card ">
+                                <i class="bi bi-truck text-orange"></i>
+                                <span>أحدث معدات الرصف</span>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6">
+                            <div class="highlight-card ">
+                                <i class="bi bi-people text-orange"></i>
+                                <span>فريق هندسي متخصص</span>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6">
+                            <div class="highlight-card ">
+                                <i class="bi bi-clock text-orange"></i>
+                                <span>الالتزام بالمواعيد</span>
+                            </div>
+                        </div>
+
+                    </div>
+                    <button class="btn gradient-orange text-white px-4 py-3 rounded-pill fw-bold glow-orange my-4 "
+                        onclick="scrollToContact()">
+
+                        <span> تواصل مع فريقنا</span>
+                        <i class="bi bi-arrow-left"></i>
+                    </button>
+
+                </div>
+                <div class="col-lg-6">
+
+                    <div class="image-grid ">
+
+                        <div class="main-img">
+                            <img src="images/about-1.jpg" />
+                        </div>
+
+                        <div class="small-img">
+                            <img src="images/img-2.jpg" />
+                        </div>
+
+                        <div class="small-img">
+                            <img src="images/img-3.jpg" />
+                        </div>
+
+                    </div>
+                    <div class="floating-badge">
+                        <div class="icon-box">
+                            <i class="bi bi-star-fill text-white"></i>
+                        </div>
+                        <div>
+                            <small>تقييم عملائنا</small>
+                            <h5>4.9 / 5.0</h5>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section id="values" class="values-section position-relative  overflow-hidden">
+        <div class="values-bg"></div>
+
+        <div class="container position-relative z-2">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="section-badge mb-3 ">
+                    <span class="line"></span>
+                    <span>قيمنا</span>
+                    <span class="line"></span>
+                </div>
+
+                <h2 class="section-title ">القيم التي تقودنا</h2>
+
+                <p class="text-white-50 mt-3 ">
+                    ترتكز بصمة الطرق على منظومة قيم راسخة تحكم كل قرار وكل مشروع ننفذه
+                </p>
+            </div>
+            <div class="row g-4 mb-5 py-5" data-aos="fade-up">
+
+                <div class="col-12 col-md-6 col-lg-3 ">
+                    <div class="value-card h-100">
+                        <div class="icon-box mb-4" style="--c:#FF7A00;">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h5 class="mb-3">الجودة</h5>
+                        <p>نلتزم بأعلى معايير الجودة في كل مرحلة من مراحل التنفيذ.</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 ">
+                    <div class="value-card h-100">
+                        <div class="icon-box mb-4" style="--c:#FF7A00;">
+                            <i class="bi bi-shield-exclamation"></i>
+                        </div>
+                        <h5 class="mb-3">الأمان</h5>
+                        <p>سلامة الفريق والبيئة المحيطة على رأس أولوياتنا.</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 ">
+                    <div class="value-card h-100">
+                        <div class="icon-box mb-4" style="--c:#FF7A00;">
+                            <i class="bi bi-clipboard-check"></i>
+                        </div>
+                        <h5 class="mb-3">الالتزام</h5>
+                        <p>نلتزم بالعقود والجداول الزمنية دون تأخير.</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 ">
+                    <div class="value-card h-100">
+                        <div class="icon-box mb-4" style="--c:#FF7A00;">
+                            <i class="bi bi-lightning"></i>
+                        </div>
+                        <h5 class="mb-3">السرعة</h5>
+                        <p>تنفيذ سريع بدون التنازل عن الجودة.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="section-divider my-5">
+            </div>
+
+            <div class="py-5 my-5">
+                <div class="text-center mb-4 " data-aos="fade-up">
+                    <h2 class="section-title">نطمح دائماً للأعلى</h2>
+                </div>
+
+                <div class="row g-4 py-4" data-aos="fade-up">
+
+                    <div class="col-md-4 ">
+                        <div class="goal-item">
+                            <i class="bi bi-building"></i>
+                            تطوير البنية التحتية على المستوى الوطني
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 ">
+                        <div class="goal-item">
+                            <i class="bi bi-trophy"></i>
+                            تنفيذ المشاريع بأعلى مستويات الجودة
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 ">
+                        <div class="goal-item">
+                            <i class="bi bi-calendar-check"></i>
+                            الالتزام التام بالمواعيد المحددة
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 ">
+                        <div class="goal-item">
+                            <i class="bi bi-tools"></i>
+                            استخدام أحدث المعدات والتقنيات
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 ">
+                        <div class="goal-item">
+                            <i class="bi bi-globe"></i>
+                            التوسع في الأسواق الإقليمية
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 ">
+                        <div class="goal-item">
+                            <i class="bi bi-people"></i>
+                            بناء شراكات طويلة الأمد
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="section-divider my-5">
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section position-relative overflow-hidden">
+
+        <div class="services-bg"></div>
+
+        <div class="container position-relative z-2">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="section-badge mb-3">
+                    <span class="line"></span>
+                    <span>خدماتنا</span>
+                    <span class="line"></span>
+                </div>
+
+                <h2 class="section-title ">خدماتنا المتكاملة</h2>
+
+                <p class="text-white mt-3 ">
+                    نقدم منظومة متكاملة من الخدمات الهندسية لتلبية جميع احتياجاتك
+                </p>
+            </div>
+            <div class="row g-4" data-aos="fade-up">
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="service-card">
+
+                        <div class="service-img">
+                            <img src="https://images.unsplash.com/photo-1731845627343-d3d2e2fccc9d" />
+                            <div class="overlay"></div>
+                            <span class="tag">الأكثر طلباً</span>
+                        </div>
+
+                        <div class="service-body">
+                            <div class="icon-title d-flex align-items-center g-2">
+                                <div class="icon-box mb-0">
+                                    <i class="bi bi-truck"></i>
+                                </div>
+                                <h5>رصف الطرق</h5>
+                            </div>
+                            <p>تنفيذ مشاريع رصف الطرق بجميع أنواعها.</p>
+
+                            <button class="service-btn" onclick="scrollToContact()">
+                                استفسر الآن <i class="bi bi-arrow-left"></i>
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img
+                                src="https://img.rocket.new/generatedImages/rocket_gen_img_1fbb7369c-1773040220906.png" />
+                            <div class="overlay"></div>
+                        </div>
+
+                        <div class="service-body">
+                            <div class="icon-title d-flex align-items-center g-2">
+                                <div class="icon-box mb-0">
+                                    <i class="bi bi-tools"></i>
+                                </div>
+                                <h5>أعمال الأسفلت</h5>
+                            </div>
+                            <p>خبرة واسعة في جميع أعمال الأسفلت.</p>
+
+                            <button class="service-btn" onclick="scrollToContact()">
+                                استفسر الآن <i class="bi bi-arrow-left"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img src="https://images.unsplash.com/photo-1697359153143-48320365796c" />
+                            <div class="overlay"></div>
+                        </div>
+
+                        <div class="service-body">
+                            <div class="icon-title d-flex align-items-center g-2">
+                                <div class="icon-box mb-0">
+                                    <i class="bi bi-arrow-repeat"></i>
+                                </div>
+                                <h5>صيانة الطرق</h5>
+                            </div>
+                            <p>برامج صيانة دورية وطارئة للطرق.</p>
+
+                            <button class="service-btn" onclick="scrollToContact()">
+                                استفسر الآن <i class="bi bi-arrow-left"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img src="https://images.unsplash.com/photo-1706658471768-ec4084e81021" />
+                            <div class="overlay"></div>
+                        </div>
+
+                        <div class="service-body">
+                            <div class="icon-title d-flex align-items-center g-2">
+                                <div class="icon-box mb-0">
+                                    <i class="bi bi-grid-3x3-gap"></i>
+                                </div>
+                                <h5>تنفيذ المواقف</h5>
+                            </div>
+                            <p>تصميم وتنفيذ مواقف السيارات.</p>
+
+                            <button class="service-btn" onclick="scrollToContact()">
+                                استفسر الآن <i class="bi bi-arrow-left"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img
+                                src="https://img.rocket.new/generatedImages/rocket_gen_img_1b8216a12-1778365791616.png" />
+                            <div class="overlay"></div>
+                            <span class="tag">شامل</span>
+                        </div>
+
+                        <div class="service-body">
+                            <div class="icon-title d-flex align-items-center g-2">
+                                <div class="icon-box mb-0">
+                                    <i class="bi bi-building"></i>
+                                </div>
+                                <h5>البنية التحتية</h5>
+                            </div>
+                            <p>تنفيذ شبكات الصرف والأرصفة.</p>
+
+                            <button class="service-btn" onclick="scrollToContact()">
+                                استفسر الآن <i class="bi bi-arrow-left"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img
+                                src="https://img.rocket.new/generatedImages/rocket_gen_img_1ab0c1898-1770158908819.png" />
+                            <div class="overlay"></div>
+                        </div>
+
+                        <div class="service-body">
+                            <div class="icon-title d-flex align-items-center g-2">
+                                <div class="icon-box mb-0">
+                                    <i class="bi bi-file-check"></i>
+                                </div>
+                                <h5>المقاولات</h5>
+                            </div>
+                            <p>خدمات المقاولات العامة الشاملة.</p>
+
+                            <button class="service-btn" onclick="scrollToContact()">
+                                استفسر الآن <i class="bi bi-arrow-left"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section id="why-us" class=" position-relative overflow-hidden why-us">
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-gradient-to-bottom opacity-75"></div>
+        <div class="position-absolute top-25 end-0 blob-primary"></div>
+
+        <div class="container position-relative z-2">
+
+            <div class="text-center mb-5 " data-aos="fade-up">
+                <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+                    <span class="bg-orange" style="width:50px; height:1px; background-color: #FF7A00;"></span>
+                    <span class="text-orange fw-bold small text-uppercase">لماذا نحن</span>
+                    <span class="bg-orange" style="width:50px; height:1px; background-color: #FF7A00;"></span>
+                </div>
+
+                <h2 class="fw-black section-title ">
+                    لماذا تختار بصمة الطرق؟
+                </h2>
+
+                <p class="text-white-50 mt-3 ">
+                    ما يميزنا ليس فقط ما نقوله، بل ما أنجزناه على أرض الواقع
+                </p>
+            </div>
+
+            <div class="row g-4 align-items-center" data-aos="fade-up">
+                <div class="col-lg-6 ">
+                    <div class="position-relative rounded-4 overflow-hidden" style="height:500px;">
+
+                        <img src="images/img-12.jpg" class="w-100 h-100 object-fit-cover" alt="">
+
+                        <div class="position-absolute bottom-0 start-0 w-100 p-3 glass-card">
+
+                            <div class="row text-center">
+
+                                <div class="col">
+                                    <div class="fw-bold text-orange">500+</div>
+                                    <small class="text-white">مشروع</small>
+                                </div>
+
+                                <div class="col">
+                                    <div class="fw-bold text-orange">15+</div>
+                                    <small class="text-white">سنة</small>
+                                </div>
+
+                                <div class="col">
+                                    <div class="fw-bold text-orange">98%</div>
+                                    <small class="text-white">رضا</small>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row g-3">
+
+                        <div class="col-12 col-sm-6">
+                            <div class="strength-card  glass-card">
+                                <div class="d-flex justify-content-between align-items-center mb-2 ">
+
+                                    <div class="icon-box">
+                                        <i class="fa-solid fa-user-graduate text-orange"></i>
+                                    </div>
+
+                                    <div class="fw-black text-orange counter" data-target="15" data-suffix="+">0+</div>
+                                </div>
+
+                                <h3 class="fw-bold h5">خبرة طويلة</h3>
+                                <small class="text-white-50">أكثر من 15 عاماً من الخبرة</small>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6">
+                            <div class="strength-card ">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+
+                                    <div class="icon-box">
+                                        <i class="fa-solid fa-users text-orange"></i>
+                                    </div>
+
+                                    <div class="fw-black text-orange counter" data-target="80" data-suffix="+">0+</div>
+                                </div>
+
+                                <h3 class="fw-bold h5">فريق متخصص</h3>
+                                <small class="text-white-50">كوادر هندسية مؤهلة</small>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6">
+                            <div class="strength-card ">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+
+                                    <div class="icon-box">
+                                        <i class="fa-solid fa-gear text-orange"></i>
+                                    </div>
+
+                                    <div class="fw-black text-orange counter" data-target="50" data-suffix="+">0+</div>
+                                </div>
+
+                                <h3 class="fw-bold h5">معدات حديثة</h3>
+                                <small class="text-white-50">أسطول متطور</small>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6">
+                            <div class="strength-card ">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+
+                                    <div class="icon-box">
+                                        <i class="fa-solid fa-bolt text-orange"></i>
+                                    </div>
+
+                                    <div class="fw-black text-orange counter" data-target="98" data-suffix="%">0%</div>
+                                </div>
+
+                                <h3 class="fw-bold h5">تنفيذ سريع</h3>
+                                <small class="text-white-50">التزام بالمواعيد</small>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="position-relative overflow-hidden cta-section">
+        <div class="position-absolute top-0 start-0 w-100 h-100">
+            <img src="https://images.unsplash.com/photo-1658569258245-b3791946fa19" class="w-100 h-100 object-fit-cover"
+                alt="road background" />
+
+            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(10,10,10,0.82);"></div>
+
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-gradient-overlay"></div>
+        </div>
+
+        <div class="position-absolute top-50 start-50 translate-middle blob-primary"></div>
+
+        <div class="container position-relative text-center text-white py-5" data-aos="fade-up">
+
+            <div
+                class="d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill border border-orange border-opacity-25 bg-orange bg-opacity-10 mb-4 ">
+                <span class="orange-dot"></span>
+                <small class="text-orange fw-bold text-uppercase">ابدأ مشروعك اليوم</small>
+            </div>
+
+            <h2 class="fw-bolder display-5 mb-3 ">
+                جاهزون لتنفيذ مشروعك
+                <span class="d-block text-gradient-orange">بأعلى جودة وأسرع وقت</span>
+            </h2>
+
+            <p class="text-white-50 fs-5 mx-auto mb-4 " style="max-width:600px;">
+                فريقنا الهندسي متاح للتشاور ووضع الحلول المثلى لمشروعك. تواصل معنا الآن واحصل على عرض سعر مجاني خلال 24
+                ساعة.
+            </p>
+
+            <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+
+                <button
+                    class="gradient-orange glow-orange border-orange text-white fw-semibold px-5 py-3 rounded-pill d-flex align-items-center justify-content-center gap-2"
+                    onclick="scrollToContact()">
+
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span class="text-white"> اطلب عرض سعر مجاني</span>
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+
+                <a href="tel:+966500000000"
+                    class="btn btn-outline-light btn-lg px-5  rounded-pill d-flex align-items-center justify-content-center gap-2">
+
+                    <i class="fa-solid fa-phone"></i>
+                    اتصل بنا مباشرة
+                </a>
+
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-center gap-5 mt-5 ">
+
+                <div class="d-flex align-items-center gap-2 text-white-50">
+                    <i class="fa-solid fa-shield text-orange"></i>
+                    <small>ضمان الجودة</small>
+                </div>
+
+                <div class="d-flex align-items-center gap-2 text-white-50">
+                    <i class="fa-solid fa-clock text-orange"></i>
+                    <small>رد خلال 24 ساعة</small>
+                </div>
+
+                <div class="d-flex align-items-center gap-2 text-white-50">
+                    <i class="fa-solid fa-star text-orange"></i>
+                    <small>تقييم 4.9/5</small>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <span class="sub-title">معرض أعمالنا</span>
+
+            </div>
+
+            <div class="row g-4" data-aos="fade-up">
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="images/img-2.jpg" alt="">
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="images/img-3.jpg" alt="">
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="images/img-4.jpg" alt="">
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="images/img-5.jpg" alt="">
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="images/img-6.jpg" alt="">
+
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="images/img-7.jpg" alt="">
+
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="images/img-8.jpg" alt="">
+
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="images/img-9.jpg" alt="">
+
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="images/img-10.jpg" alt="">
+
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="images/img-11.jpg" alt="">
+
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+    <section id="stats" class="stats-section position-relative overflow-hidden">
+
+        <div class="stats-bg"></div>
+
+        <div class="container position-relative z-2">
+
+            <div class="row text-center g-4" data-aos="fade-up">
+
+                <div class="col-6 col-md-3 stat-item">
+                    <div class="stat-num">
+                        <span data-target="15" data-suffix="+">0</span>
+                    </div>
+                    <div class="stat-title">سنة خبرة</div>
+                    <div class="stat-sub">في قطاع الطرق والمقاولات</div>
+                </div>
+
+                <div class="col-6 col-md-3 stat-item">
+                    <div class="stat-num">
+                        <span data-target="500" data-suffix="+">0</span>
+                    </div>
+                    <div class="stat-title">مشروع منجز</div>
+                    <div class="stat-sub">على مستوى المملكة</div>
+                </div>
+
+                <div class="col-6 col-md-3 stat-item">
+                    <div class="stat-num">
+                        <span data-target="200" data-suffix="+">0</span>
+                    </div>
+                    <div class="stat-title">عميل راضٍ</div>
+                    <div class="stat-sub">حكومي وخاص</div>
+                </div>
+
+                <div class="col-6 col-md-3 stat-item">
+                    <div class="stat-num">
+                        <span data-target="98" data-suffix="%">0</span>
+                    </div>
+                    <div class="stat-title">نسبة الرضا</div>
+                    <div class="stat-sub">من عملائنا الكرام</div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section id="contact" class="contact-section  position-relative">
+
+        <div class="container position-relative">
+
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="section-badge d-flex justify-content-center align-items-center gap-3 mb-2">
+                    <span class="line"></span>
+                    <span class="text-orange fw-bold small">تواصل معنا</span>
+                    <span class="line"></span>
+                </div>
+
+                <h2 class="fw-bold mb-3">نحن هنا لخدمتك</h2>
+                <p class="text-white-50">تواصل معنا لمناقشة مشروعك والحصول على عرض سعر مجاني</p>
+            </div>
+
+            <div class="row g-4 align-items-center" data-aos="fade-up">
+
+                <div class="col-lg-4">
+
+                    <div class="contact-list">
+
+                        <a href="tel:+966566041951" class="contact-card">
+                            <div class="icon">
+                                <i class="bi bi-telephone-fill text-orange"></i>
+                            </div>
+                            <div>
+                                <small>الهاتف</small>
+                                <div>0566041951</div>
+                            </div>
+                        </a>
+
+                        <a href="mailto:maged7820@gmail.com" class="contact-card">
+                            <div class="icon"><i class="bi bi-envelope-fill text-orange"></i></div>
+                            <div>
+                                <small>البريد الإلكتروني</small>
+                                <div>maged7820@gmail.com</div>
+                            </div>
+                        </a>
+
+                        <div class="contact-card">
+                            <div class="icon"><i class="bi bi-geo-alt-fill text-orange"></i></div>
+                            <div>
+                                <small>العنوان</small>
+                                <div>جدة، حي الفيصلية، السعودية</div>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="icon">
+                                <i class="bi bi-clock-fill text-orange"></i>
+                            </div>
+                            <div>
+                                <small>أيام العمل</small>
+                                <div>الأحد - الخميس</div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+                </div>
+
+                <div class="col-lg-8">
+
+                    <div class="form-box">
+
+                        <div id="successBox" class="success-box d-none text-center">
+                            <div class="check mb-2">✔</div>
+                            <h4 class="mb-2">تم الإرسال بنجاح</h4>
+                            <p class="mb-2">سنتواصل معك خلال 24 ساعة</p>
+                            <button class="btn btn-outline-orange" onclick="resetForm()">إرسال جديد</button>
+                        </div>
+
+                        <form id="contactForm">
+
+                            <h5 class="mb-4">أرسل رسالة</h5>
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+                                    <input class="form-control" id="name" placeholder="الاسم">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <input class="form-control" id="phone" placeholder="الهاتف">
+                                </div>
+
+                                <div class="col-12">
+                                    <input class="form-control" id="email" placeholder="البريد الإلكتروني">
+                                </div>
+
+                                <div class="col-12">
+                                    <select class="form-select" id="service">
+                                        <option>اختر الخدمة</option>
+                                        <option>رصف الطرق</option>
+                                        <option>أعمال الأسفلت</option>
+                                        <option>صيانة الطرق</option>
+                                        <option>تنفيذ المواقف</option>
+                                        <option>البنية التحتية</option>
+                                        <option>المقاولات</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-12">
+                                    <textarea class="form-control" id="message" rows="5"
+                                        placeholder="تفاصيل المشروع"></textarea>
+                                </div>
+
+                                <div class="col-12">
+                                    <button id="submitBtn" class="btn submit-btn w-100">
+                                        إرسال الطلب
+                                    </button>
+                                </div>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <footer class="footer-section border-top pt-5">
+        <div class="container" data-aos="fade-up">
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-4 text-center text-lg-start">
+                    <div class="d-flex align-items-center justify-content-center justify-content-lg-start gap-1">
+                        <div class="footer-logo">
+                            <img src="images/logo.png" alt="بصمة الطرق" width="100">
+                        </div>
+
+                        <h5 class="mb-0 fw-bold">
+                            بصمة الطرق للاسفلت والمقاولات
+                        </h5>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <ul class="footer-links list-unstyled d-flex flex-wrap justify-content-center gap-4 mb-0">
+                        <li><a href="#hero">الرئيسية</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#services">خدماتنا</a></li>
+                        <li><a href="#why-us">لماذا نحن</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 text-center text-lg-end">
+
+                    <div class="d-flex justify-content-center justify-content-lg-end gap-3 mb-3">
+
+                        <a href="https://wa.me/966566041951" target="_blank" class="social-icon">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+
+                        <a href="#" class="social-icon">
+                            <i class="bi bi-twitter-x"></i>
+                        </a>
+
+                        <a href="#" class="social-icon">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                    </div>
+
+
+                </div>
+                <div
+                    class="d-flex flex-column justify-content-center gap-2 flex-lg-row justify-content-lg-between copyright pt-3">
+                    <div class="d-flex justify-content-center text-center align-items-center">
+                        <p class=" mb-0 d-flex justify-content-center">
+                            جميع الحقوق محفوظة © 2026 بصمة الطرق للاسفلت والمقاولات
+                        </p>
+
+                    </div>
+                    <div class="dev-credit text-center pb-3">
+                        <a href="https://www.facebook.com/share/1VLSz5k66C/" target="_blank"
+                            class="d-inline-flex align-items-center gap-2 text-decoration-none">
+
+                            <span class="text-white">تصميم وبرمجة</span>
+
+                            <img src="images/novexlogo.jpg" alt="Developer Logo" width="70" height="70"
+                                style="object-fit:contain; border-radius: 50%;">
+
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="https://wa.me/966566041951" target="_blank" class="whatsapp-float">
+        <i class="bi bi-whatsapp"></i>
+        <span class="whatsapp-tooltip">تواصل معنا الآن</span>
+    </a>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
